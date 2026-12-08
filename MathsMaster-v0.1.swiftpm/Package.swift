@@ -8,15 +8,15 @@ import PackageDescription
 import AppleProductTypes
 
 let package = Package(
-    name: "MathsMaster2",
+    name: "MathsMaster-v0-1",
     platforms: [
         .iOS("26.0")
     ],
     products: [
         .iOSApplication(
-            name: "MathsMaster2",
+            name: "MathsMaster v0.1",
             targets: ["AppModule"],
-            bundleIdentifier: "com.darkinthenight.mathsmaster2",
+            bundleIdentifier: "com.darkinthenight.mathsmaster.v0-1",
             displayVersion: "0.1",
             bundleVersion: "1",
             appIcon: .placeholder(icon: .leaf),
